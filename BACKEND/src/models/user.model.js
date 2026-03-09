@@ -18,7 +18,17 @@ const userSchema = new mongoose.Schema({
         type: String,
         enum: ["RESIDENT", "ADMIN"],
         default: "RESIDENT"
-    }
+    },
+    appartment_id: {
+        type: String,
+        required: true,
+        default: "1B"
+    },
+    refreshToken: {
+        type: String,
+        unique: true,
+        sparse: true
+    },
 
 }, { timestamps: true })
 
